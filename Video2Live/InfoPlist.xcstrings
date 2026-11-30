@@ -1,0 +1,8 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "CFBundleDisplayName": {"extractionState":"manual","localizations":{"en":{"stringUnit":{"state":"translated","value":"Video to Live Photo"}},"zh-Hans":{"stringUnit":{"state":"translated","value":"视频转实况"}},"zh-Hant":{"stringUnit":{"state":"translated","value":"影片轉原況照片"}},"ja":{"stringUnit":{"state":"translated","value":"動画をライブフォトに"}}}},
+    "NSPhotoLibraryAddUsageDescription": {"extractionState":"manual","localizations":{"en":{"stringUnit":{"state":"translated","value":"Save the Live Photos you make to Photos."}},"zh-Hans":{"stringUnit":{"state":"translated","value":"将你制作的实况照片保存到相册。"}},"zh-Hant":{"stringUnit":{"state":"translated","value":"將你做的原況照片儲存到相簿。"}},"ja":{"stringUnit":{"state":"translated","value":"作成したライブフォトを写真に保存します。"}}}}
+  },
+  "version": "1.0"
+}
